@@ -1,4 +1,4 @@
-# Android BKK Agung
+# Android BKK Adhi
 
 Aplikasi Android berbasis **Kotlin** yang terintegrasi dengan portal informasi/lowongan kerja **BKK SMKN 6 Surakarta**.
 
